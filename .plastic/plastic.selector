@@ -1,0 +1,4 @@
+repository "machine project/machine project@20067541682952@cloud"
+  path "/"
+    br "/main"
+    co "/main"
